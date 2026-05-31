@@ -1,7 +1,8 @@
 ## Hi there 👋
 
-<!--
-**businessshleader8/businessshleader8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+my name is Adam, am new to Github.. would like to connect with people and get into the comunity.
+
+**Adam* is a ✨ _special_ ✨ Profide because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -13,4 +14,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
